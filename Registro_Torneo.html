@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro Torneo</title>
+</head>
+<body>
+    <h1>Formulario de Registro del Torneo</h1>
+   <form>
+      <table>
+         <tr>
+            <td><label>Nombre del jugador:</label></td>
+            <td><input type="text" name="nombre" minlength="3" maxlength="15" required></td>
+         </tr>
+         <tr>
+            <td><label>Correo electrónico:</label></td>
+            <td><input type="email" name="email" required></td>
+         </tr>
+         <tr>
+            <td><label>Edad:</label></td>
+            <td><input type="number" name="edad" min="12" max="40" required></td>
+         </tr>
+         <tr>
+            <td><label>Nickname:</label></td>
+            <td><input type="text" name="nickname" pattern="[A-Za-z0-9]+" required></td>
+         </tr>
+         <tr>
+            <td><label>Categoría:</label></td>
+            <td>
+               <input type="radio" name="categoria" value="Principiante" required> Principiante
+               <input type="radio" name="categoria" value="Intermedio"> Intermedio
+               <input type="radio" name="categoria" value="Experto"> Experto
+            </td>
+         </tr>
+         <tr>
+            <td><label>Juegos favoritos:</label></td>
+            <td>
+               <input type="checkbox" name="juegos[]" value="FIFA"> FIFA
+               <input type="checkbox" name="juegos[]" value="LoL"> LoL
+               <input type="checkbox" name="juegos[]" value="Clash Royale"> Clash Royale
+               <input type="checkbox" name="juegos[]" value="Fortnite"> Fortnite
+            </td>
+         </tr>
+         <tr>
+            <td><label>Fecha de inscripción:</label></td>
+            <td><input type="date" name="fecha_inscripcion" min="2025-01-01" max="2025-12-31" required></td>
+         </tr>
+         <tr>
+            <td colspan="2">
+               <input type="submit" value="Enviar">
+               <input type="reset" value="Restablecer">
+            </td>
+         </tr>
+      </table>
+   </form>
+</body>
+</html>
